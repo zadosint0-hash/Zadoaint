@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+pandas
+pyarrow
+huggingface_hub
+requests
